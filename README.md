@@ -13,7 +13,7 @@ npm run validate
 npm run dev
 ```
 
-The local preview uses a disposable SQLite fixture with mock identity; it is not production authentication. The public deployment runs on managed Cloudflare Workers with D1 via ChatGPT Sites. The trusted Sites dispatch controls identity headers: **do not deploy this worker directly on a public standalone Worker without replacing this identity integration with verified authentication**.
+The local preview uses a disposable SQLite fixture with mock identity; it is not production authentication. The public deployment runs on managed Cloudflare Workers with D1. The trusted Sites dispatch controls identity headers: **do not deploy this worker directly on a public standalone Worker without replacing this identity integration with verified authentication**.
 
 ## Deployment
 
